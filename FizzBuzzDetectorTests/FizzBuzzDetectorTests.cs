@@ -38,7 +38,7 @@ public class FizzBuzzDetectorTests
     {
         var result = _detector.getOverlappings("One, two! three?");
 
-        Assert.Equal("ONe, two! Fizz?", result._Result);
+        Assert.Equal("One, two! Fizz?", result._Result);
         Assert.Equal(1, result._Count);
     }
 }
