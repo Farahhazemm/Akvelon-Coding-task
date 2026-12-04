@@ -1,6 +1,9 @@
 ﻿using FizzBuzz;
 
-string input = @"Farah is studying Csharp and learning .NET ,She updates her CV and applies for jobs";
+string input = @"Mary had a little lamb
+Little lamb, little lamb
+Mary had a little lamb
+It's fleece was white as snow";
 FizzBuzzDetector detector = new FizzBuzzDetector();
 
 FizzBuzzResult result = detector.getOverlappings(input);

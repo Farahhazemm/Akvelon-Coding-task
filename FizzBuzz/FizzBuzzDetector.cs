@@ -25,10 +25,17 @@ namespace FizzBuzz
 
                 int l = r;
 
-                while (r < input.Length && char.IsLetterOrDigit(input[r]))
-                    r++;
+                while (r < input.Length)
+                {
+                    if (char.IsLetterOrDigit(input[r]))
+                        r++;
+                    else if (input[r] == '\'' && r + 1 < input.Length && char.IsLetterOrDigit(input[r + 1]))
+                        r++;
+                    else
+                        break;
+                }
 
-                string word = input.Substring(l, r - l);
+                    string word = input.Substring(l, r - l);
 
                 count++;
 
